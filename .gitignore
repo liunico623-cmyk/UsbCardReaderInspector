@@ -1,0 +1,19 @@
+# Build outputs
+*.exe
+*.dll
+*.pdb
+*.obj
+bin/
+obj/
+
+# Visual Studio / IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# OS & temporary files
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
