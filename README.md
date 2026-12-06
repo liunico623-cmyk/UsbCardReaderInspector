@@ -80,4 +80,4 @@ UsbCardReaderInspector/
 
 ## 开源协议 (License)
 
-本项目基于 [MIT License](LICENSE) 开源，可自由使用、修改与分发。
+本项目基于 [GNU General Public License v3.0 (GPL-3.0)](LICENSE) 开源。任何修改或衍生作品在分发时须同样以 GPL-3.0 协议开源并公开源代码。
